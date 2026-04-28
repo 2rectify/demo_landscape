@@ -1,0 +1,259 @@
+/* app/[suburb]/suburb.module.css */
+
+.hero {
+  position: relative;
+  padding: 80px 0 80px;
+  overflow: hidden;
+}
+
+.heroGrid {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(244,208,63,0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 700px;
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  letter-spacing: var(--letter-spacing);
+  text-transform: uppercase;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.heroSub {
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--color-text-muted);
+  font-weight: 300;
+  max-width: 520px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ctaPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 15px 32px;
+  background: var(--color-cta);
+  color: var(--color-background);
+  border-radius: var(--radius-button);
+  transition: background 0.15s, transform 0.12s;
+}
+
+.ctaPrimary:hover {
+  background: #ffe566;
+  transform: translateY(-2px);
+}
+
+.ctaGhost {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 14px 32px;
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-button);
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.ctaGhost:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ── Intro ── */
+.intro { padding: var(--space-section) 0; }
+
+.introLayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+}
+
+@media (min-width: 900px) {
+  .introLayout { grid-template-columns: 1fr 360px; gap: 64px; align-items: start; }
+}
+
+.introTitle {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: clamp(1.6rem, 2.5vw, 2.4rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin: 16px 0 20px;
+  line-height: 1.1;
+}
+
+.introText {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+  font-weight: 300;
+  margin-bottom: 32px;
+}
+
+.nearbyWrap { margin-top: 8px; }
+.nearbyLabel {
+  font-family: var(--font-accent);
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.nearbyList { display: flex; flex-wrap: wrap; gap: 6px; }
+.nearbyLink, .nearbyTag {
+  font-family: var(--font-accent);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text-muted);
+  transition: color 0.15s, border-color 0.15s;
+}
+.nearbyLink:hover { color: var(--color-primary); border-color: var(--color-primary-border); }
+
+/* Trust card */
+.trustCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: sticky;
+  top: 88px;
+}
+
+.trustTitle {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  line-height: 1.4;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 14px;
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.trustCta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 14px;
+  background: var(--color-primary);
+  color: var(--color-background);
+  border-radius: var(--radius-button);
+  margin-top: 8px;
+  transition: background 0.15s;
+}
+
+.trustCta:hover { background: #ffe566; }
+
+/* ── Services ── */
+.services { padding: 0 0 var(--space-section); }
+
+.servicesTitle {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  margin: 16px 0 28px;
+  line-height: 1.1;
+}
+
+.servicesList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+@media (min-width: 640px) {
+  .servicesList { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 1024px) {
+  .servicesList { grid-template-columns: repeat(3, 1fr); }
+}
+
+.serviceItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.serviceItemName {
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.serviceItemPrice {
+  font-family: var(--font-accent);
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.contactSection {
+  padding: var(--space-section) 0;
+  border-top: 1px solid var(--color-border);
+}

@@ -1,0 +1,102 @@
+.section {
+  padding:    var(--space-section) 0;
+  background: var(--color-surface);
+}
+
+.header { margin-bottom: 3.5rem; }
+.title em { color: var(--color-primary); }
+
+/* Photo cards — top row */
+.photoGrid {
+  display:               grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:                   1.25rem;
+  margin-bottom:         1.25rem;
+}
+
+.photoCard {
+  border-radius:  var(--radius);
+  overflow:       hidden;
+  background:     var(--color-surface);
+  box-shadow:     var(--shadow-card);
+  border:         1px solid var(--color-border);
+  cursor:         pointer;
+}
+
+.photoWrap {
+  position: relative;
+  height:   200px;
+}
+.photoOverlay {
+  position:   absolute;
+  inset:      0;
+  background: linear-gradient(to top, rgba(26,46,26,0.5) 0%, transparent 60%);
+}
+
+.photoCardContent {
+  padding: 1.5rem;
+}
+.iconWrap {
+  display:       inline-flex;
+  padding:       0.5rem;
+  background:    rgba(45,106,79,0.08);
+  border-radius: 8px;
+  color:         var(--color-primary);
+  margin-bottom: 0.75rem;
+}
+.cardName {
+  font-family:   var(--font-heading);
+  font-size:     1.05rem;
+  font-weight:   700;
+  color:         var(--color-text);
+  margin-bottom: 0.4rem;
+}
+.cardDesc {
+  font-size:   0.875rem;
+  color:       var(--color-text-muted);
+  line-height: 1.55;
+}
+
+/* Compact cards — bottom row */
+.compactGrid {
+  display:               grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:                   1.25rem;
+}
+
+.compactCard {
+  display:       flex;
+  align-items:   flex-start;
+  gap:           0.9rem;
+  padding:       1.25rem;
+  background:    var(--color-background);
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius);
+  cursor:        pointer;
+}
+.compactIcon {
+  color:      var(--color-primary);
+  flex-shrink: 0;
+  padding-top: 0.1rem;
+}
+.compactName {
+  font-family:   var(--font-body);
+  font-size:     0.9rem;
+  font-weight:   600;
+  color:         var(--color-text);
+  margin-bottom: 0.25rem;
+}
+.compactDesc {
+  font-size:  0.8rem;
+  color:      var(--color-text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .photoGrid   { grid-template-columns: 1fr 1fr; }
+  .compactGrid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  .photoGrid   { grid-template-columns: 1fr; }
+  .compactGrid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,63 @@
+/* globals.css — Landscaper Fresh skin */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --color-primary:     #2D6A4F;
+  --color-secondary:   #52B788;
+  --color-background:  #F4F7F4;
+  --color-surface:     #FFFFFF;
+  --color-text:        #1A2E1A;
+  --color-text-muted:  #6B8F71;
+  --color-border:      rgba(45,106,79,0.12);
+  --color-cta:         #2D6A4F;
+  --color-accent:      #95D5B2;
+
+  --font-display:     'Playfair Display', Georgia, serif;
+  --font-heading:     'Playfair Display', Georgia, serif;
+  --font-body:        'DM Sans', system-ui, sans-serif;
+  --font-accent:      'Space Mono', monospace;
+  --font-size-hero:   clamp(2.8rem, 6.5vw, 6.5rem);
+  --font-weight-display: 700;
+  --letter-spacing:   -0.02em;
+  --line-height:      1.55;
+
+  --radius:           12px;
+  --radius-button:    999px;
+  --shadow:           0 8px 40px rgba(45,106,79,0.10);
+  --shadow-card:      0 2px 20px rgba(45,106,79,0.08);
+
+  --motion-speed:     0.55s;
+  --motion-easing:    cubic-bezier(0.34, 1.56, 0.64, 1);
+  --space-section:    110px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color:            var(--color-text);
+  font-family:      var(--font-body);
+  line-height:      var(--line-height);
+  font-size:        1rem;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Grain texture overlay */
+body::after {
+  content:  '';
+  position: fixed;
+  inset:    0;
+  pointer-events: none;
+  z-index:  9999;
+  opacity:  0.018;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 256px;
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }

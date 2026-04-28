@@ -1,0 +1,5 @@
+/* styles/Home.module.css */
+
+.contactSection {
+  padding: var(--space-section) 0;
+}

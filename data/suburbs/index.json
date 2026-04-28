@@ -1,0 +1,24 @@
+{
+  "suburbs": [
+    { "slug": "southport",         "name": "Southport" },
+    { "slug": "surfers-paradise",  "name": "Surfers Paradise" },
+    { "slug": "broadbeach",        "name": "Broadbeach" },
+    { "slug": "robina",            "name": "Robina" },
+    { "slug": "bundall",           "name": "Bundall" },
+    { "slug": "labrador",          "name": "Labrador" },
+    { "slug": "benowa",            "name": "Benowa" },
+    { "slug": "parkwood",          "name": "Parkwood" },
+    { "slug": "molendinar",        "name": "Molendinar" },
+    { "slug": "nerang",            "name": "Nerang" },
+    { "slug": "helensvale",        "name": "Helensvale" },
+    { "slug": "coomera",           "name": "Coomera" },
+    { "slug": "upper-coomera",     "name": "Upper Coomera" },
+    { "slug": "oxenford",          "name": "Oxenford" },
+    { "slug": "mermaid-beach",     "name": "Mermaid Beach" },
+    { "slug": "miami",             "name": "Miami" },
+    { "slug": "burleigh-heads",    "name": "Burleigh Heads" },
+    { "slug": "palm-beach",        "name": "Palm Beach" },
+    { "slug": "coolangatta",       "name": "Coolangatta" },
+    { "slug": "currumbin",         "name": "Currumbin" }
+  ]
+}

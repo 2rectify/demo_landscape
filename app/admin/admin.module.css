@@ -1,0 +1,318 @@
+/* app/admin/admin.module.css */
+
+/* ── Lock screen ── */
+.lockScreen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-background);
+}
+
+.lockCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 48px 40px;
+  width: 100%;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.lockIcon {
+  font-size: 36px;
+  line-height: 1;
+}
+
+.lockTitle {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text);
+}
+
+.lockSub {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.pinInput {
+  width: 100%;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--color-text);
+  outline: none;
+  text-align: center;
+  letter-spacing: 4px;
+  margin-top: 8px;
+}
+
+.pinInput:focus {
+  border-color: var(--color-primary);
+}
+
+.pinBtn {
+  width: 100%;
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  padding: 14px;
+  background: var(--color-primary);
+  color: var(--color-background);
+  border-radius: var(--radius-button);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.pinBtn:hover { background: #ffe566; }
+
+.errorMsg {
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #ff6b6b;
+  text-align: center;
+}
+
+.loading {
+  padding: 80px 40px;
+  text-align: center;
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+/* ── Dashboard layout ── */
+.dashboard {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  min-height: 100vh;
+}
+
+@media (max-width: 767px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  position: sticky;
+  top: 64px;
+  height: calc(100vh - 64px);
+  overflow-y: auto;
+}
+
+.sidebarTitle {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sidebarItem {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: color 0.15s, background 0.15s;
+}
+
+.sidebarItem:hover { color: var(--color-text); background: rgba(255,255,255,0.04); }
+
+.sidebarItemActive {
+  color: var(--color-primary) !important;
+  background: rgba(244, 208, 63, 0.08) !important;
+}
+
+.sidebarDivider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 12px 0;
+}
+
+.saveBtn {
+  width: 100%;
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 12px;
+  background: var(--color-primary);
+  color: var(--color-background);
+  border: none;
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.saveBtn:hover:not(:disabled) { background: #ffe566; }
+.saveBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.statusMsg {
+  margin-top: 8px;
+  font-family: var(--font-accent);
+  font-size: 9px;
+  letter-spacing: 1px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.statusOk  { color: #52c87a; }
+.statusErr { color: #ff6b6b; }
+
+/* ── Main panel ── */
+.panel {
+  padding: 40px 48px;
+  max-width: 800px;
+}
+
+@media (max-width: 767px) {
+  .panel { padding: 24px 20px; }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text);
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 16px;
+}
+
+.sectionHelper {
+  font-size: 13px;
+  color: var(--color-text-muted);
+  margin-top: -12px;
+}
+
+.sectionBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ── Field ── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldLabel {
+  font-family: var(--font-accent);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.fieldHelper {
+  font-size: 11px;
+  color: var(--color-text-muted);
+  opacity: 0.6;
+  margin-top: -2px;
+}
+
+.input, .textarea {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-text);
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.input:focus, .textarea:focus { border-color: var(--color-primary); }
+.textarea { resize: vertical; min-height: 72px; }
+
+.hint {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/* ── List card (services, testimonials, faq) ── */
+.listCard {
+  display: flex;
+  gap: 16px;
+  padding: 20px;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.listCardNum {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--color-primary);
+  opacity: 0.3;
+  line-height: 1;
+  flex-shrink: 0;
+  min-width: 28px;
+}
+
+.listCardFields {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ── Offer preview ── */
+.offerPreview {
+  background: var(--color-primary);
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-family: var(--font-accent);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--color-background);
+  text-align: center;
+}
