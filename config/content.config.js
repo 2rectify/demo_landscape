@@ -1,7 +1,7 @@
 const content = {
   phone:        '0400000000',
   phoneDisplay: '0400 000 000',
-  email:        'hello@stirpielandscaping.com.au',
+  email:        'hello@greenandco.com.au',
   abn:          '00 000 000 000',
   specialOffer: null,
   hours: {

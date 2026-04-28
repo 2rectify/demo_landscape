@@ -1,6 +1,6 @@
 // config/site.config.js
 const site = {
-  businessName:   'Stirpie Landscaping',
+  businessName:   'Green & Co. Landscaping',
   trade:          'landscaper',
   tradePlural:    'landscapers',
   tagline:        'Transforming outdoor spaces across the Gold Coast',
@@ -8,7 +8,7 @@ const site = {
   region:         'Gold Coast',
   state:          'QLD',
   country:        'AU',
-  domain:         'https://stirpielandscaping.com.au',
+  domain:         'https://greenandco.com.au',
 
   seo: {
     titleTemplate:       '{trade} {suburb} | {businessName}',

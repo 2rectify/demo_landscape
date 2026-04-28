@@ -2,7 +2,7 @@ import '../styles/globals.css'
 import Layout from '../components/Layout'
 
 export const metadata = {
-  title:       'Stirpie Landscaping | Gold Coast Landscaper',
+  title:       'Green & Co. Landscaping | Gold Coast Landscaper',
   description: 'Professional landscaping, lawn care, turf supply and garden design across the Gold Coast. Free quotes.',
 }
 
